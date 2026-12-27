@@ -24,7 +24,7 @@ tool), so one prompt holds every AI. Acting asks you first.
 | Super + Shift + W | show / hide the AI's own desktop (the sandbox) |
 
 In the dotfiles they are the Screen AI group of `hypr/modules/keybinds.lua`; anywhere else, copy
-`hyprland.lua` from here. Free Hand won't act without the STOP bind. Hyprland runs binds only for real keyboards, so the AI can't press
+`hyprland.lua` from here (there, resume is Super + Shift + Escape). Free Hand won't act without the STOP bind. Hyprland runs binds only for real keyboards, so the AI can't press
 any of them.
 
 ## Setup
