@@ -31,7 +31,7 @@ any of them.
 
 1. In your NixOS flake:
    ```nix
-   inputs.free-hand.url = "github:Boing-Git/free-hand";
+   inputs.free-hand.url = "github:Boing-Git/free-hand-linux/dotfiles";
    # in modules:
    inputs.free-hand.nixosModules.default
    { services.freehand = { enable = true; user = "you"; }; }
